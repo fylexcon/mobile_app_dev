@@ -7,6 +7,7 @@
   ],
   "scripts": {
     "week1": "npm start --workspace=apps/week1",
+    "week3": "npm start --workspace=apps/week3",
     "typecheck": "npm run tsc --workspaces --if-present"
   }
 }
